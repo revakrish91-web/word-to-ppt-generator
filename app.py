@@ -1,5 +1,7 @@
 import streamlit as st
 
+Path("input").mkdir(exist_ok=True)
+Path("images").mkdir(exist_ok=True
 from parser import parse_docx
 from ppt_builder import create_ppt
 
