@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+
+input/*
+output/*
+images/*
+
+!input/.gitkeep
+!output/.gitkeep
+!images/.gitkeep
+
+*.pptx
